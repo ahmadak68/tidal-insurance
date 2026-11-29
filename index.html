@@ -17,13 +17,12 @@
     .err { color: #fecaca; max-width: 36rem; }
     iframe { border: 0; width: 100%; height: 100%; display: block; background: #fff; }
   </style>
-  <!-- Cache-bust: phones otherwise keep a dead trycloudflare apiOrigin for ~10 minutes. -->
-  <script src="/tidal-insurance/config.js?v=20261028c"></script>
+  <script src="/tidal-insurance/config.js"></script>
   <script>
     // Fallback when hosted at site root (pages.dev / custom domain)
     if (!window.TIDAL_CUSTOMER_PUBLIC) {
       var s = document.createElement('script');
-      s.src = './config.js?v=20261028c';
+      s.src = './config.js';
       document.head.appendChild(s);
     }
   </script>
@@ -35,11 +34,11 @@
       <p>Preparing your secure journey…</p>
     </div>
   </div>
-  <script src="/tidal-insurance/app.js?v=20261028c"></script>
+  <script src="/tidal-insurance/app.js"></script>
   <script>
     if (!window.__TIDAL_APP_LOADED__) {
       var a = document.createElement('script');
-      a.src = './app.js?v=20261028c';
+      a.src = './app.js';
       document.body.appendChild(a);
     }
   </script>

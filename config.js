@@ -1,3 +1,3 @@
-﻿window.TIDAL_CUSTOMER_PUBLIC = {
-  apiOrigin: "https://proposed-fully-librarian-mazda.trycloudflare.com"
+window.TIDAL_CUSTOMER_PUBLIC = {
+  apiOrigin: "https://missed-specification-assistance-anymore.trycloudflare.com"
 };
