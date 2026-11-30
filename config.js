@@ -1,3 +1,3 @@
 window.TIDAL_CUSTOMER_PUBLIC = {
-  apiOrigin: "https://missed-specification-assistance-anymore.trycloudflare.com"
+  apiOrigin: "https://remain-bell-vatican-bumper.trycloudflare.com"
 };
